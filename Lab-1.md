@@ -1,22 +1,22 @@
-**## NAME: HARISH CHANDRA JYOSHI**
+## **NAME: HARISH CHANDRA JYOSHI**
 
-**## CLASS ID: 12**
+## **CLASS ID: 12**
 
-**## TEAM ID: 04**
+## **TEAM ID: 04**
 
-**## UMKC EMAIL ID: hjddh@mail.umkc.edu**
+## **EMAIL ID: hjddh@mail.umkc.edu**
 
-**## NAME: ATLURI VENKATA AKHILA KRISHNA**
+## **NAME: ATLURI VENKATA AKHILA KRISHNA**
 
-**## CLASS ID: 02**
+## **CLASS ID: 02**
 
-**## TEAM ID: 04**
+## **TEAM ID: 04**
 
-**## UMKC EMAIL ID: vagq2@mail.umkc.edu**
+## **EMAIL ID: vagq2@mail.umkc.edu**
 
-**## Video link: **
+## **Video link:**
 
-**## TASK 1:**
+## **TASK 1:**
 
 ### **Objective**
 
@@ -31,7 +31,7 @@
 
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/Lab1/Documentation/part%201.png)
 
-**## TASK 2:**
+## **TASK 2:**
 
 ### **Objective**
 
@@ -56,13 +56,13 @@ students who are attending class "Web Application".Find the list of students who
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/Lab1/Documentation/part3.png)
 
 
-**## TASK 4: **
+**## TASK 4:**
 
 ### **Objective:**
 
-**4. Write a python program to create the following management systems. **
+**4. Write a python program to create the following management systems.**
 **a. Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.)**
-**Prerequisites: **
+**Prerequisites:**
 **a. Your code should have at least five classes**
 **b. Your code should have _init_ constructor in all the classes**
 **c. Your code should show inheritance at least once**
@@ -72,7 +72,7 @@ students who are attending class "Web Application".Find the list of students who
 **g. Use multiple Inheritance at least once**
 **h. Create instances of all classes and show the relationship between them**
 
-**Created 5 classes namely Patient, Doctor, clerk, book, nurse. Used inheritance between the classes and relationship among the classes is shown.**
+**Created 5 classes namely Patient, Doctor, clerk, book, nurse. Used inheritance between the classes and relationship between the classes is shown.**
 
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/Lab1/Documentation/part4_1.png)
 
