@@ -1,13 +1,3 @@
-
-
-
-
-
-
-
-
-
-la
 **## NAME: HARISH CHANDRA JYOSHI**
 
 **## CLASS ID: 12**
