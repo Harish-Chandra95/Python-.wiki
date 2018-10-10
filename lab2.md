@@ -90,8 +90,6 @@ Calculated the accuarcy scores by changing the K values.
 
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/part4.png)
 
-When we increase the value of k, the model fits better which inturn leads to low variance. If the value of k is low, the model overfits the data and leads to high variance.
+When we provide a smaller value for k, suppose k=1, it provides more natural fit and leads to less variance, and when we provide a greater value for k, like k=50, it overfits the model and leads to high variance.
 
-We can see a accuracy of 95.5 when k is 50
-and accuarcy of
-
+we got a accuracy of 99.7% when k=1 and accuracy of 95.5 when k=50.
