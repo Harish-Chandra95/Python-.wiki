@@ -68,6 +68,30 @@ we have choose diabetes as our dataset and implemented "poly" kernel with degree
 
 comparing the results we found out that rbf kernel has the greater accuracy in the diabetes dataset. Generally the accuracy depends on the c and gamma parameters. More the random state, greater the accuracy.
 
+### **TASK3:**
 
+**Performing summarization on the text data:**
 
+we have taken a text file and performed lemmatization. we have implemented word tokenization initially and implemented lemmatization and bigrams on the tokens and later implemented sentence tokenization, extracted them and concatinated the sentences. 
+
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/part3_1.png)
+
+**Output:**
+
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/part3_2.png)
+
+### **TASK4:**
+
+**Reporting your views on the k nearest neighbor algorithm when we change the K**
+
+Here we have taken digits dataset and implemented k nearest neighbour algorithm on this.
+divided the data into training and testing data.
+Calculated the accuarcy scores by changing the K values.
+
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/part4.png)
+
+When we increase the value of k, the model fits better which inturn leads to low variance. If the value of k is low, the model overfits the data and leads to high variance.
+
+We can see a accuracy of 95.5 when k is 50
+and accuarcy of
 
