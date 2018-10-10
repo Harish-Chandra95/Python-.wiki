@@ -11,3 +11,63 @@
 # **UMKC MAIL ID : vagq2@mail.umkc.edu**
 
 # **Video link:**
+
+
+### **TASK1:**
+
+**a) Choosing any dataset and plotting each category in dataset.**
+ 
+we have choose diabetes as our dataset and plotted each of the category in the dataset. we made use of seaborn library and matplotlib to plot the each category in the dataset.
+
+**AGE**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/age.png)
+
+**BMI**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/bmi.png)
+
+**BP**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/bp.png)
+
+**SEX**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/sex.png)
+
+**S1**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/s1.png)
+
+**s2**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/s2.png)
+
+**s3**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/s3.png)
+
+**s4**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/s4.png)
+
+**s5**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/s5.png)
+
+**s6**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/s6.png)
+
+**Y**
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/plots/y.png)
+
+**b) creating and evaluating one model based on naive bayes classification**
+
+we have choose diabetes as our dataset and performed naive bayes classification and evaluated our model and printing the test accuracy of the model.
+
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/part1.png)
+
+### **TASK2:**
+  
+Implementing Support Vector Machine classification:
+
+we have choose diabetes as our dataset and implemented "poly" kernel with degree=4 and "rbf" kernel and compared the accuracy between two models.
+
+![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/part2.png)
+
+comparing the results we found out that rbf kernel has the greater accuracy in the diabetes dataset. Generally the accuracy depends on the c and gamma parameters. More the random state, greater the accuracy.
+
+
+
+
