@@ -60,7 +60,7 @@ we have choose diabetes as our dataset and performed naive bayes classification 
 
 ### **TASK2:**
   
-Implementing Support Vector Machine classification:
+**Implementing Support Vector Machine classification:**
 
 we have choose diabetes as our dataset and implemented "poly" kernel with degree=4 and "rbf" kernel and compared the accuracy between two models.
 
