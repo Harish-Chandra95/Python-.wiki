@@ -88,8 +88,17 @@ Here we have taken digits dataset and implemented k nearest neighbour algorithm 
 divided the data into training and testing data.
 Calculated the accuarcy scores by changing the K values.
 
+
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/lab2/Documentation/part4.png)
 
 When we provide a smaller value for k, suppose k=1, it provides more natural fit and leads to less variance, and when we provide a greater value for k, like k=50, it overfits the model and leads to high variance.
 
 we got a accuracy of 99.7% when k=1 and accuracy of 95.5 when k=50.
+
+
+## **References:**
+
+1.https://stackabuse.com/k-nearest-neighbors-algorithm-in-python-and-scikit-learn/
+2.https://stackoverflow.com/questions/42191717/python-random-state-in-splitting-dataset/42197534
+3.https://www4.stat.ncsu.edu/~boos/var.select/diabetes.html
+4.https://seaborn.pydata.org/tutorial/categorical.html
