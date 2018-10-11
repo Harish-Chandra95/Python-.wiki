@@ -100,5 +100,6 @@ we got a accuracy of 99.7% when k=1 and accuracy of 95.5 when k=50.
 
 1.https://stackabuse.com/k-nearest-neighbors-algorithm-in-python-and-scikit-learn/
 2.https://stackoverflow.com/questions/42191717/python-random-state-in-splitting-dataset/42197534
+
 3.https://www4.stat.ncsu.edu/~boos/var.select/diabetes.html
 4.https://seaborn.pydata.org/tutorial/categorical.html
