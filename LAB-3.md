@@ -81,11 +81,11 @@ loss= 4%
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/lab3/Documentation/l4%20graph.png)
 
 ## **Observation:** 
-From the scenarios, we can say that scenario 1 and 2 performed better as the loss was 3% but the scenario 1 has the advantage as it has greater accuracy. Scenario 4 has the greater accuracy with a loss 0f 4
+From the scenarios, we can say that scenario 1 and 2 performed better as the loss was 3% but the scenario 2 has the advantage as it has greater accuracy. Scenario 4 has the greater accuracy with a loss 0f 4
 
 ## **Task2:**
 
-### **Implement 5the Logistic Regression with any data set of your choice**
+### **Implement the Logistic Regression with any data set of your choice**
 
 **I have used MNIST as my dataset and performed linear regression in the following scenarios:**
 
@@ -127,7 +127,7 @@ loss= 27%
  
 Batch size: 50
 epoch:30
-activation:softamx
+activation:softmax
 optimizer: SGD
 Accuracy= 92%
 loss=29%
@@ -142,7 +142,7 @@ loss=29%
  
 Batch size: 140
 epoch:100
-activation:softamx
+activation:softmax
 optimizer: RMSprop
 Accuracy= 93%
 loss=29%
