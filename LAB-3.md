@@ -81,11 +81,11 @@ loss= 4%
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/lab3/Documentation/l4%20graph.png)
 
 ## **Observation:** 
-From the scenarios, we can say that scenario 1 and 2 performed better as the loss was 3% but the scenario 1 has the advantage as it has greater accuracy.
+From the scenarios, we can say that scenario 1 and 2 performed better as the loss was 3% but the scenario 1 has the advantage as it has greater accuracy. Scenario 4 has the greater accuracy with a loss 0f 4
 
 ## **Task2:**
 
-### **Implement the Logistic Regression with any data set of your choice**
+### **Implement 5the Logistic Regression with any data set of your choice**
 
 **I have used MNIST as my dataset and performed linear regression in the following scenarios:**
 
@@ -155,7 +155,7 @@ loss=29%
 
 ## **Observation:**
 
-From the above cases, we can say that scenario 2 has performed better as it has a 27% loss which is a bit less compared to other cases.
+From the above cases, we can say that scenario 2 has performed better as it has a 27% loss which is a bit less compared to other cases. case 4 has the greater accuracy of 93% but has a loss of 29%. 
 
 ## **References:**
 
