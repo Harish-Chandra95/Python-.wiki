@@ -126,7 +126,7 @@ loss= 27%
 **Scenario 3:**
  
 Batch size: 50
-epoch:130
+epoch:30
 activation:softamx
 optimizer: SGD
 Accuracy= 92%
