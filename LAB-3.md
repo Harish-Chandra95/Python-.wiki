@@ -80,7 +80,7 @@ loss= 4%
 
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/lab3/Documentation/l4%20graph.png)
 
-## **Observation: ** 
+## **Observation:** 
 From the scenarios, we can say that scenario 1 and 2 performed better as the loss was 3% but the scenario 1 has the advantage as it has greater accuracy.
 
 ## **Task2:**
