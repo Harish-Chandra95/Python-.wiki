@@ -12,11 +12,11 @@ We worked on MNIST datasets to achieve text classification and evaluated the mod
 
 **Objective:**
 
-    Imagine you want to increase the performance of your model by adding the more convolutional layer. Follow the instruction below and then report how the performance changed.(apply all at once)
+Imagine you want to increase the performance of your model by adding the more convolutional layer. Follow the instruction below and then report how the performance changed.(apply all at once)
 
 **Approaches:**
 
-    We have performed text classification on MNIST dataset by adding convolutional, max pooling and dropout layers sequentially and measured the accuracy along with tensorboard model.
+We have performed text classification on MNIST dataset by adding convolutional, max pooling and dropout layers sequentially and measured the accuracy along with tensorboard model.
 
 **Case 1:**
 
