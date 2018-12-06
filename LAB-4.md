@@ -4,7 +4,7 @@
 ## **NAME:VENKATA AKHILA KRISHNA ATLURI**
 ## **CLASS ID:04**
 ## **UMKC MAIL ID : vagq2@mail.umkc.edu**
-## **Video link:** https://youtu.be/4BBrN8Z_U5U
+## **Video link:** 
 
 ### **TASK1:**
  **Implement the text classification with CNN model, with a new dataset which is not used in the class**
