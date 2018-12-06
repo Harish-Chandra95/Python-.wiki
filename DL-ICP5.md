@@ -8,7 +8,8 @@
 
 **Introduction:**
 
-We worked on MNIST datasets to achieve text classification and evaluated the model for accuracy.
+Working on Image classification
+
 
 **Objective:**
 
