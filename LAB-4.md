@@ -104,8 +104,10 @@ The output is shown below:
 
 Code:
 ![](https://github.com/Harish-Chandra95/Python-/blob/master/lab4/Documentation/tc_image_code.png)
+
 **References:**
 
 1.https://keras.io/datasets/
+
 2.https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/
 
